@@ -1,0 +1,2 @@
+This is my first simple text file.
+Learning Git commands.
